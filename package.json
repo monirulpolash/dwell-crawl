@@ -1,0 +1,40 @@
+{
+  "name": "dwell-crawl",
+  "version": "1.0.0",
+  "description": "Audit property developer websites with Firecrawl and generate dwell3d-ready site-data.json and redesign briefs.",
+  "type": "module",
+  "bin": {
+    "dwell-crawl": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "fixtures",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "demo": "node dist/cli.js --demo"
+  },
+  "keywords": [
+    "firecrawl",
+    "real-estate",
+    "web-scraping",
+    "cli",
+    "template",
+    "dwell3d"
+  ],
+  "author": "Monirul Polash",
+  "license": "MIT",
+  "dependencies": {
+    "@mendable/firecrawl-js": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
